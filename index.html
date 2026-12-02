@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star Catcher – Mein erstes JavaScript-Spiel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-card">
+    <p class="eyebrow">MEIN ERSTES PROGRAMMIERPROJEKT</p>
+    <h1>Star Catcher</h1>
+    <p class="intro">Fange die Sterne und weiche den Meteoriten aus!</p>
+
+    <div class="stats" aria-live="polite">
+      <span>Punkte: <strong id="score">0</strong></span>
+      <span>Leben: <strong id="lives">3</strong></span>
+    </div>
+
+    <div class="game-area" id="gameArea">
+      <div class="player" id="player" aria-label="Spieler"></div>
+      <p class="message" id="message">Klicke auf „Spiel starten“</p>
+    </div>
+
+    <div class="controls">
+      <button id="startButton">Spiel starten</button>
+      <p>Steuerung: ← → oder A / D</p>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
